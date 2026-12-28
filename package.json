@@ -11,10 +11,10 @@
     "type-check": "vue-tsc --build --force"
   },
   "dependencies": {
-    "@adaptabletools/adaptable-vue3-aggrid": "24.1.0",
-    "ag-grid-enterprise": "36.3.0",
-    "ag-grid-vue3": "36.3.0",
-    "ag-charts-enterprise": "14.3.0",
+    "@adaptabletools/adaptable-vue3-aggrid": "~24.1.0",
+    "ag-grid-enterprise": "~36.3.0",
+    "ag-grid-vue3": "~36.3.0",
+    "ag-charts-enterprise": "~14.3.0",
     "vue": "^3.4.30"
   },
   "devDependencies": {
